@@ -1,5 +1,5 @@
 # PLASTIQ AI
-### Intelligent Waste Detection, Collection & Regional Pollution Monitoring System
+### Intelligent Waste Detection, Collection & Regional Pollution Monitoring System 
 **Tagline:** *Detect. Report. Collect. Restore.*
 
 An Engineering Design & Technology (IDT) platform grounded in field observations from the Dry Waste Collection Centre at **Janaki Rama Layout, Geddaalahalli, Vadarapalya, Hennur Gardens, Bengaluru, Karnataka**.
