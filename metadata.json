@@ -1,0 +1,6 @@
+{
+  "name": "PLASTIQ AI",
+  "description": "Intelligent Waste Detection, Collection & Regional Pollution Monitoring System — Detect. Report. Collect. Restore.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
